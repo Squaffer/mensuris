@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mensuris Design Inspector</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'app-bg': '#0A0A0B',
+                        'panel': '#141417',
+                        'panel-border': '#2A2A35',
+                        'text-main': '#F3F4F6',
+                        'text-muted': '#9CA3AF'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0A0B;
+            color: #F3F4F6;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.15) 0px, transparent 50%);
+            background-attachment: fixed;
+        }
+        .glass-panel {
+            background: rgba(20, 20, 23, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col items-center py-12 px-4 sm:px-6 lg:px-8">
+
+    <div class="max-w-3xl w-full space-y-8">
+        
+        <!-- Header -->
+        <div class="text-center space-y-4">
+            <h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl">Privacy Policy</h1>
+            <p class="text-lg text-text-muted">Mensuris - Design Inspector</p>
+            <p class="text-sm text-text-muted">Last updated: May 29, 2026</p>
+        </div>
+
+        <!-- Content -->
+        <div class="glass-panel rounded-2xl p-8 sm:p-12 space-y-8 text-text-muted leading-relaxed">
+            
+            <section>
+                <h2 class="text-2xl font-semibold text-white mb-4 flex items-center gap-2">
+                    <span class="text-indigo-500">1.</span> Introduction
+                </h2>
+                <p>
+                    LH WebApps ("we", "us", or "our") respects your privacy and is committed to protecting it. This Privacy Policy explains how <strong>Mensuris - Design Inspector</strong> (the "Extension") handles your data. Our core philosophy is simple: <strong>What happens in your browser, stays in your browser.</strong>
+                </p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-semibold text-white mb-4 flex items-center gap-2">
+                    <span class="text-indigo-500">2.</span> Data Collection & Usage
+                </h2>
+                <p class="mb-3">
+                    The Extension operates entirely locally on your device. We <strong>do not</strong> collect, store, track, or transmit any of the following to our servers:
+                </p>
+                <ul class="list-disc pl-5 space-y-2 text-sm">
+                    <li>Your browsing history or URLs visited.</li>
+                    <li>The content, HTML, or CSS of the websites you inspect.</li>
+                    <li>Personal identification information.</li>
+                    <li>Usage analytics or tracking metrics.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-semibold text-white mb-4 flex items-center gap-2">
+                    <span class="text-indigo-500">3.</span> Local Storage
+                </h2>
+                <p>
+                    The Extension uses your browser's local storage (<code>chrome.storage.local</code>) exclusively to save your personal preferences (e.g., measurement units, theme, language) and to securely store your Pro license key so you do not have to re-enter it. This data never leaves your device unless required for license validation.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-semibold text-white mb-4 flex items-center gap-2">
+                    <span class="text-indigo-500">4.</span> Third-Party Services (Lemon Squeezy)
+                </h2>
+                <p>
+                    If you purchase and activate a Pro license, the Extension communicates with our payment and licensing provider, <strong>Lemon Squeezy</strong> (<code>api.lemonsqueezy.com</code>). 
+                </p>
+                <p class="mt-3 text-sm border-l-2 border-indigo-500 pl-4 py-2 bg-indigo-500/10 rounded-r-lg">
+                    The only data transmitted is your <strong>License Key</strong> and a unique, anonymous <strong>Instance ID</strong> generated to manage your active devices (seats). No browsing data or inspected website content is ever sent to Lemon Squeezy.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-semibold text-white mb-4 flex items-center gap-2">
+                    <span class="text-indigo-500">5.</span> Changes to This Policy
+                </h2>
+                <p>
+                    We may update this Privacy Policy from time to time. If we make significant changes, we will update the "Last updated" date at the top of this policy.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="text-2xl font-semibold text-white mb-4 flex items-center gap-2">
+                    <span class="text-indigo-500">6.</span> Contact & Imprint
+                </h2>
+                <p class="mb-3">If you have any questions about this Privacy Policy, please contact us:</p>
+                <div class="bg-panel/50 border border-panel-border rounded-xl p-5 text-sm space-y-1">
+                    <p class="font-medium text-white">LH WebApps</p>
+                    <p>Leon Hoscheidt</p>
+                    <p>Gartenstraße 91</p>
+                    <p>53721 Siegburg</p>
+                    <p>Germany</p>
+                    <p class="pt-2 text-indigo-400 hover:text-indigo-300">
+                        <a href="mailto:info@lhwebapps.com">info@lhwebapps.com</a>
+                    </p>
+                </div>
+            </section>
+
+        </div>
+
+        <div class="text-center text-xs text-text-muted pb-8">
+            &copy; 2026 LH WebApps. All rights reserved.
+        </div>
+    </div>
+
+</body>
+</html>
